@@ -29,7 +29,8 @@ L'architecture de déploiement est composée des éléments suivants :
     - **Dans la configuration DHCP des deux sous-réseaux**, vous pouvez choisir librement le pool d'attribution d’adresses de DHCP
 
 - 5 machines virtuelles avec 
-    - 1 vCPU, 2 GB de RAM, l’image `Ubuntu Server 24.04.1 LTS`
+    - 1 vCPU, 2 GB de RAM, l’image `Ubuntu Server 26.04.1 LTS - Resolute Raccoon`. 
+      - **Attention !** Assurez-vous de sélectionner l'image `Resolute Raccoon` et non la version `Docker Ready` !
     - Interfaces réseau faisant partie des réseaux respectant l'architecture de déploiement
         - **Attention!** Pour éviter les problèmes de DNS, lors de la création des VMs routeurs, sélectionnez le réseau par défaut (***vlanXXXX***) comme première interface
     - Clé SSH créée précédemment
@@ -65,7 +66,7 @@ L'architecture de déploiement est composée des éléments suivants :
 **Visualisez avec Wireshark via SSH les paquets échangés entre le Router 1 et le Router 2. Que pouvez-vous conclure?**
 - Vous pouvez utiliser le Wireshark via SSH avec la commande suivante:
     ```bash
-    ssh ubuntu@ADRESSE_IP_DU_ROUTEUR "sudo tcpdump -s0 -U -n -w - -i enp1s0 'not port 22'" | wireshark -i -
+    ssh ubuntu@ADRESSE_IP_DU_ROUTEUR "sudo tcpdump -s0 -U -n -w - -i <PORT_EXTERNE> 'not port 22'" | wireshark -i -
     ```
 
 ## 3 - Protection du tunnel GRE avec IPsec - Gestion des clés manuelle
