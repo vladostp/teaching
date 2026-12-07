@@ -30,7 +30,7 @@ L'architecture de déploiement est composée des éléments suivants :
 
 - 5 machines virtuelles avec 
     - 1 vCPU, 2 GB de RAM, l’image `Ubuntu Server 24.04.5 LTS - Noble Numbat`. 
-      - **Attention !** Assurez-vous de sélectionner l'image `Resolute Raccoon` et non la version `Docker Ready` !
+      - **Attention !** Assurez-vous de sélectionner l'image `Noble Numbat` et non la version `Docker Ready` !
     - Interfaces réseau faisant partie des réseaux respectant l'architecture de déploiement
         - **Attention!** Pour éviter les problèmes de DNS, lors de la création des VMs routeurs, sélectionnez le réseau par défaut (***vlanXXXX***) comme première interface
     - Clé SSH créée précédemment
