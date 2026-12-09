@@ -49,9 +49,6 @@ L'architecture de déploiement est composée des éléments suivants :
     - https://www.revsys.com/writings/quicktips/nat.html
 
 **Vérifiez que les hôtes des deux réseaux peuvent communiquer avec l'extérieur, mais ne peuvent pas communiquer entre eux.**
-<!---
-- Si vous rencontrez des problèmes avec la résolution DNS, supprimez les entrées de la table de routage pour les adresses `10.10.10.10` et `10.10.10.11` sur tous les machines.
---->
 
 ## 2 - Tunnel GRE
 **Configurez un tunnel GRE entre Router 1 et Router 2.**
