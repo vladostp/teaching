@@ -118,16 +118,16 @@ Dans cette section, vous allez configurer un VPN **OpenVPN** avec le Router 1 co
 - Commencez par installer les packages `openvpn` et `easy-rsa`.
 
 - Créez une autorité de certification sur le Router 1, vous pouvez vous inspirer du tutoriel suivant (jusqu'à l'étape 3) :
-    - https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-a-certificate-authority-ca-on-ubuntu-20-04
+    - https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-a-certificate-authority-on-ubuntu-22-04
 
 - Pour configurer la partie serveur et générer les clés et certificats pour les clients, vous pouvez vous inspirer du tutoriel suivant (les étapes 3,4,5,6,7,10):
-    - https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-an-openvpn-server-on-ubuntu-20-04
+    - https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-an-openvpn-server-on-ubuntu-22-04
     - Comme toutes les actions sont effectuées sur le Routeur 1, vous n'avez pas besoin de transmettre des clés, des demandes de signature et des certificats entre les machines.
     - Tout d'abord, créez une clé privée et un certificat pour le serveur.
         - N'obliez pas de copier les certificats `server.crt` et `ca.crt` dans `/etc/openvpn/server`.
     - Ensuite, générez des clés et des certificats pour deux clients (Router 2 et Host EXT).
     - Finalement, configurez et démarrez le serveur OpenVPN.
-        - Ne modifiez pas l'utilisateur et le groupe dans la configuration du serveur OpenVPN.
+        - Ne modifiez pas **l'utilisateur** et **le groupe** dans la configuration du serveur OpenVPN.
 
 **Configurez le serveur OpenVPN pour qu’il annonce la route du réseau A à ses clients.**
 - Pour cela, vous devez configurer une ***push "route"*** dans **server.conf**
